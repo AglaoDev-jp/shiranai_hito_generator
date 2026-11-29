@@ -126,16 +126,6 @@ Tkinter は Python の標準 GUI ライブラリであり、その動作には T
 
 これらのプロジェクトの開発者、貢献者、関係者の皆様に、心より感謝申し上げます。
 
-## 配布物について
-
-| 配布先 | 収録するもの |
-| --- | --- |
-| GitHub リポジトリ | Python ソース、README、`icon.ico`、`LICENSE.txt`、`licenses/`、`.gitignore` |
-| GitHub Releases に Windows 実行版を掲載する場合 | 実際にビルドした実行ファイル一式、起動方法、アプリの MIT License、同梱するソフトウェアに対応したライセンスと著作権表示 |
-
-Windows 実行版を PyInstaller で作る場合は、Windows 上で対象のアーキテクチャに合わせてビルドします。`icon.ico` はビルド時に `--icon icon.ico` で指定できます。アイコンを埋め込んだ実行ファイルは、エクスプローラーと起動後の表示を Windows 上で確認してください。
-
-公開前に、実際のビルドに含まれる Python、Tcl/Tk、追加ライブラリ、Microsoft ランタイム等のファイルとバージョンを確認し、該当するライセンス文書・著作権表示を配布 ZIP に同梱してください。PyInstaller の標準の配布例外が適用される場合、生成した実行ファイルのライセンスは同梱ライブラリの条件に従って選べます。[PyInstaller のライセンス](https://pyinstaller.org/en/stable/license.html)
 
 ---
 
