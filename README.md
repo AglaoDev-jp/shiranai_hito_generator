@@ -6,6 +6,11 @@
 
 画像生成AI向けの英語プロンプトと、キャラクター設定の日本語説明を同時に出力します。
 
+## 実行ファイルのダウンロード
+
+- [最新版をダウンロード](https://github.com/AglaoDev-jp/shiranai_hito_generator/releases/latest)
+- [リリース一覧](https://github.com/AglaoDev-jp/shiranai_hito_generator/releases)
+
 ## 動作環境と起動方法
 
 ソース版を動かすには、Python 3 と Tkinter が使えるデスクトップ環境が必要です。コードは Python 3.8 の構文に対応しており、Python 3.12 と 3.13 で動作を確認しています。新規にインストールする場合は、[サポート期間内の Python](https://devguide.python.org/versions/) をお使いください。
