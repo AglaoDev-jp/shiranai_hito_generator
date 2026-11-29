@@ -91,7 +91,7 @@ AI の支援を受けながら開発を進め、最終的な仕様の決定、�
 * 改変：可能
 * 再配布：可能
 
-利用・再配布にあたっては、MIT License の条件に従い、著作権表示およびライセンス文を保持してください。詳細は、[LICENSE-CODE](./licenses/application/LICENSE-CODE.txt)をご確認ください。
+利用・再配布にあたっては、MIT License の条件に従い、著作権表示およびライセンス文を保持してください。詳細は、[LICENSE-CODE](./licenses/application/LICENSE.txt)をご確認ください。
 
 ```text
 Code by AglaoDev-jp © 2026, licensed under the MIT License.
